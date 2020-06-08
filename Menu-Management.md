@@ -1,6 +1,6 @@
-# Menu
+## Menu
 
-## Primary Menu
+### Primary Menu
 
 The primary menu has 3 levels of hierarchy.
 
