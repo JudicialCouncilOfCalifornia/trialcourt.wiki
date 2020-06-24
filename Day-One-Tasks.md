@@ -21,6 +21,17 @@
   * Set "Unpublish on" date.
   * Save.
 * Add a new article under Family Law in Self Help.
+  * Go to Content > Add content > Book page.
+  * Set the title and body.
+  * Right click on the editor.
+  * Select Pagebuilder.
+    * Set grid.
+    * Add elements.
+  * Click "Accessibility Check" button.
+  * On the right, expand "Book Outline"
+    * In Book, select "Self-Help services"
+    * In Parent Item, select "Family Law"
+    * Save.
 * Update the office hours of a location.
 * Post a document with 3 related files and update.
 * Delete an event.
