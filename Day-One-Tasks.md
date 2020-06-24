@@ -10,7 +10,16 @@
     * Or, click on the contextual menu when you hover over the main menu.
   * "Add link"
   * Set the url, title, and parent link.
+  * Save.
 * Post an announcement, scheduled for tomorrow, for 3 days.
+  * Go to Content > Add content > Announcement
+  * Set the Alert type, title, body.
+  * Set the visibility to all pages.
+  * Set the alert as dismiss-able.
+  * Expand "Scheduling Options" on the right hand side.
+  * Set "Publish on" date.
+  * Set "Unpublish on" date.
+  * Save.
 * Add a new article under Family Law in Self Help.
 * Update the office hours of a location.
 * Post a document with 3 related files and update.
