@@ -33,5 +33,11 @@
     * In Parent Item, select "Family Law"
     * Save.
 * Update the office hours of a location.
+  * Go to Content
+  * Filter by Location
+  * Select and Edit a location.
+  * Click on the Hours tab.
+  * Update the hours of a day.
+  * Save.
 * Post a document with 3 related files and update.
 * Delete an event.
