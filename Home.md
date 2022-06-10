@@ -1,2 +1,1 @@
-* [Day One Tasks](https://github.com/JudicialCouncilOfCalifornia/trialcourt/wiki/Day-One-Tasks)
-* [Menu Management](https://github.com/JudicialCouncilOfCalifornia/trialcourt/wiki/Menu-Management)
+* [Setting Up Local Environment](https://github.com/JudicialCouncilOfCalifornia/trialcourt/wiki/Setting-Up-Local-Environment)
